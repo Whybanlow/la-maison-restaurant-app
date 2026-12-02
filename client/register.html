@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — LA MAISON</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+
+    <a href="/" class="back-link">← На главную</a>
+
+    <main class="auth-container">
+        <div class="auth-brand">
+            <span class="brand-name">LA MAISON</span>
+            <span class="brand-subtitle">FRENCH RESTAURANT</span>
+        </div>
+
+        <div class="auth-card">
+            <span class="auth-label">CREATE ACCOUNT</span>
+            <h1>Создать аккаунт</h1>
+            <p class="auth-description">
+                Зарегистрируйтесь, чтобы оформлять заказы и следить за ними.
+            </p>
+
+            <form id="registerForm">
+                <label for="name">Ваше имя</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Введите имя"
+                    required
+                    minlength="2"
+                >
+
+                <label for="email">Электронная почта</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="example@mail.com"
+                    required
+                >
+
+                <label for="password">Пароль</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Минимум 8 символов"
+                    required
+                    minlength="8"
+                >
+
+                <p id="message" class="auth-message"></p>
+
+                <button type="submit" id="registerButton">
+                    Зарегистрироваться
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                Уже есть аккаунт?
+                <a href="/login.html">Войти</a>
+            </div>
+        </div>
+
+        <p class="auth-copy">© 2026 LA MAISON · ALMATY</p>
+    </main>
+
+    <script src="/js/auth.js"></script>
+</body>
+</html>

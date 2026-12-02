@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Меню LA MAISON — французская кухня, десерты и бар.">
+    <title>Меню — LA MAISON</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/menu.css">
+    <script src="/js/menu.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <a href="/" class="logo">LA MAISON<span>.</span></a>
+
+    <nav>
+        <a href="/">Главная</a>
+        <a href="/menu.html" class="active">Меню</a>
+        <a href="/#contacts">Контакты</a>
+    </nav>
+
+    <a href="/cart.html" class="cart-link">
+        Корзина <span id="cart-count">0</span>
+    </a>
+</header>
+
+<main>
+
+    <section class="menu-intro">
+        <p class="eyebrow">LA MAISON · RESTAURANT</p>
+        <h1>Наше меню<span>.</span></h1>
+        <p>Изысканные блюда, созданные с вниманием к каждой детали.</p>
+    </section>
+
+    <section class="menu-section">
+
+        <div class="menu-heading">
+            <div>
+                <p class="eyebrow">OUR SELECTION</p>
+                <h2>Выберите своё блюдо</h2>
+            </div>
+
+            <span class="dish-total" id="dish-total">30 позиций</span>
+        </div>
+
+        <div class="category-list" id="category-list">
+            <button class="category-button active" data-category="all">Все</button>
+            <button class="category-button" data-category="appetizers">Закуски</button>
+            <button class="category-button" data-category="salads">Салаты</button>
+            <button class="category-button" data-category="soups">Супы</button>
+            <button class="category-button" data-category="main">Основные</button>
+            <button class="category-button" data-category="pasta">Паста</button>
+            <button class="category-button" data-category="desserts">Десерты</button>
+            <button class="category-button" data-category="bar">Бар</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    <a href="/" class="logo">LA MAISON<span>.</span></a>
+    <p>© 2026 LA MAISON. Все права защищены.</p>
+</footer>
+
+</body>
+</html>

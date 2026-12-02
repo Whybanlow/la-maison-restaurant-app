@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LA MAISON — современная французская кухня и атмосфера настоящего гостеприимства.">
+    <title>LA MAISON — French dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+
+<header class="header">
+    <a class="logo" href="/">
+        LA <span>MAISON</span>
+        <small>FRENCH RESTAURANT</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+
+    <nav class="nav" id="mainNav">
+        <a class="active" href="/">ГЛАВНАЯ</a>
+        <a href="/menu.html">МЕНЮ</a>
+        <a href="#story">О РЕСТОРАНЕ</a>
+        <a href="#contacts">КОНТАКТЫ</a>
+    </nav>
+
+    <div class="header-actions">
+        <div id="guestActions">
+            <a class="header-account" href="/login.html">ВОЙТИ</a>
+            <a class="header-register" href="/register.html">РЕГИСТРАЦИЯ</a>
+        </div>
+
+        <div id="userActions" hidden>
+            <a class="header-account" href="/account.html">ЛИЧНЫЙ КАБИНЕТ</a>
+            <button class="header-logout" id="logoutButton">ВЫЙТИ</button>
+        </div>
+
+        <a class="header-order" href="/menu.html">
+            НАШЕ МЕНЮ <span>↗</span>
+        </a>
+    </div>
+</header>
+
+
+<main>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-label">
+                <span></span>
+                PARISIAN SPIRIT · MODERN CUISINE
+            </div>
+
+            <h1>
+                Вкус, в котором<br>
+                живёт <em>искусство.</em>
+            </h1>
+
+            <p class="hero-copy">
+                Современная французская кухня, сезонные продукты
+                и атмосфера, в которую хочется возвращаться.
+            </p>
+
+            <div class="hero-actions">
+                <a href="/menu.html" class="button button-light">
+                    ПОСМОТРЕТЬ МЕНЮ <span>↗</span>
+                </a>
+
+                <a href="#story" class="hero-link">
+                    НАША ИСТОРИЯ <span>↓</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>EST. WITH PASSION</span>
+            <div></div>
+            <span>ALMATY · KAZAKHSTAN</span>
+        </div>
+
+        <div class="hero-side">A PLACE TO ENJOY LIFE</div>
+    </section>
+
+    <section class="intro section" id="story">
+        <div class="section-kicker">01 / НАША ФИЛОСОФИЯ</div>
+
+        <div class="intro-grid">
+            <div class="intro-heading">
+                <span class="decorative-number">01</span>
+                <h2>
+                    Не просто ужин.<br>
+                    <em>Особенное</em><br>
+                    мгновение.
+                </h2>
+            </div>
+
+            <div class="intro-text">
+                <div class="wine-line"></div>
+
+                <p>
+                    LA MAISON — место, где французские кулинарные
+                    традиции встречаются с современным взглядом
+                    на гастрономию.
+                </p>
+
+                <p>
+                    Мы ценим сезонные ингредиенты, точность
+                    в деталях и простое удовольствие от хорошей еды.
+                </p>
+
+                <a class="under-link" href="/menu.html">
+                    ПОЗНАКОМИТЬСЯ С МЕНЮ <span>↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured section">
+        <div class="section-heading">
+            <div>
+                <div class="section-kicker">02 / ВЫБОР ШЕФА</div>
+                <h2>Избранное <em>меню.</em></h2>
+                <p class="heading-description">
+                    Блюда, в которых каждая деталь имеет значение.
+                </p>
+            </div>
+
+            <a class="under-link" href="/menu.html">
+                ВСЁ МЕНЮ <span>↗</span>
+            </a>
+        </div>
+
+        <div class="dish-grid">
+
+            <article class="dish-card">
+                <div class="dish-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1000&q=85" alt="Стейк с гарниром">
+                    <span class="dish-number">01</span>
+                </div>
+
+                <div class="dish-content">
+                    <div class="dish-meta">
+                        <span>SIGNATURE</span>
+                        <span>8 900 ₸</span>
+                    </div>
+
+                    <h3>Стейк с перечным соусом</h3>
+                    <p>Нежное мясо, насыщенный соус и сезонный гарнир.</p>
+                </div>
+            </article>
+
+            <article class="dish-card">
+                <div class="dish-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=85" alt="Паста с трюфелем">
+                    <span class="dish-number">02</span>
+                </div>
+
+                <div class="dish-content">
+                    <div class="dish-meta">
+                        <span>CLASSIC</span>
+                        <span>5 600 ₸</span>
+                    </div>
+
+                    <h3>Паста с трюфельным кремом</h3>
+                    <p>Свежая паста, сливочный крем и аромат трюфеля.</p>
+                </div>
+            </article>
+
+            <article class="dish-card">
+                <div class="dish-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1000&q=85" alt="Авторский десерт">
+                    <span class="dish-number">03</span>
+                </div>
+
+                <div class="dish-content">
+                    <div class="dish-meta">
+                        <span>DESSERT</span>
+                        <span>3 200 ₸</span>
+                    </div>
+
+                    <h3>Шоколадный десерт</h3>
+                    <p>Насыщенный шоколад и нежная текстура.</p>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="featured-bottom">
+            <span>MADE WITH CARE</span>
+            <span>LA MAISON · CHEF'S SELECTION</span>
+        </div>
+    </section>
+
+    <section class="quote-section">
+        <div class="quote-image"></div>
+
+        <div class="quote-content">
+            <div class="section-kicker">03 / L'ART DE VIVRE</div>
+
+            <h2>
+                Хорошая еда —<br>
+                это <em>искусство</em><br>
+                быть вместе.
+            </h2>
+
+            <p>
+                Создаём впечатления, которые остаются с вами.
+            </p>
+
+            <a href="/menu.html" class="button button-outline">
+                ВЫБРАТЬ БЛЮДА <span>↗</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="reservation">
+        <div class="reservation-inner">
+            <div class="section-kicker">YOUR EVENING STARTS HERE</div>
+            <h2>Почувствуйте атмосферу <em>LA MAISON.</em></h2>
+            <p>Откройте меню и найдите блюдо для особенного вечера.</p>
+            <a href="/menu.html" class="button button-light">
+                ОТКРЫТЬ МЕНЮ <span>↗</span>
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer" id="contacts">
+    <div class="footer-top">
+        <a class="logo" href="/">
+            LA <span>MAISON</span>
+            <small>FRENCH RESTAURANT</small>
+        </a>
+
+        <p>
+            Современная французская кухня<br>
+            в самом сердце Алматы.
+        </p>
+
+        <a class="under-link" href="/menu.html">
+            ВАШ СТОЛ ЖДЁТ <span>↗</span>
+        </a>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 LA MAISON</span>
+        <span>ALMATY, KAZAKHSTAN</span>
+        <span>MADE WITH TASTE.</span>
+    </div>
+</footer>
+
+<script src="/js/main.js"></script>
+
+</body>
+</html>

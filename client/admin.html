@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора — LA MAISON</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+
+    <div class="admin-layout">
+
+        <aside class="sidebar">
+            <a href="/" class="brand">
+                <span>LA MAISON</span>
+                <small>ADMINISTRATION</small>
+            </a>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-section="dashboard">Обзор</button>
+                <button class="nav-item" data-section="dishes">Блюда</button>
+                <button class="nav-item" data-section="categories">Категории</button>
+                <button class="nav-item" data-section="orders">Заказы</button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="/">На сайт</a>
+                <button id="logoutButton">Выйти</button>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-header">
+                <div>
+                    <span class="header-label">LA MAISON / MANAGEMENT</span>
+                    <h1 id="pageTitle">Обзор</h1>
+                </div>
+                <div class="admin-user">
+                    <span class="admin-avatar">A</span>
+                    <span id="adminName">Администратор</span>
+                </div>
+            </header>
+
+            <section class="admin-section active" id="dashboard">
+                <div class="welcome-block">
+                    <span>ADMINISTRATOR PANEL</span>
+                    <h2>Добро пожаловать</h2>
+                    <p>Управление рестораном LA MAISON в одном месте.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span>Всего блюд</span>
+                        <strong id="dishCount">—</strong>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Категории</span>
+                        <strong id="categoryCount">—</strong>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Заказы</span>
+                        <strong id="orderCount">—</strong>
+                    </div>
+                </div>
+
+                <div class="dashboard-info">
+                    <h3>Панель управления</h3>
+                    <p>Используйте меню слева, чтобы добавлять блюда, изменять категории и отслеживать заказы.</p>
+                </div>
+            </section>
+
+            <section class="admin-section" id="dishes">
+                <div class="section-heading">
+                    <div>
+                        <span class="header-label">MENU MANAGEMENT</span>
+                        <h2>Управление блюдами</h2>
+                    </div>
+                    <button class="primary-button" id="showDishForm">Добавить блюдо</button>
+                </div>
+
+                <form id="dishForm" class="admin-form hidden">
+                    <h3 id="dishFormTitle">Новое блюдо</h3>
+
+                    <input type="hidden" id="dishId">
+
+                    <label for="dishName">Название</label>
+                    <input type="text" id="dishName" required>
+
+                    <label for="dishDescription">Описание</label>
+                    <textarea id="dishDescription" required></textarea>
+
+                    <label for="dishPrice">Цена (₸)</label>
+                    <input type="number" id="dishPrice" min="1" required>
+
+                    <label for="dishImage">Ссылка на изображение</label>
+                    <input type="url" id="dishImage">
+
+                    <label for="dishCategory">Категория</label>
+                    <select id="dishCategory" required></select>
+
+                    <label class="availability-label">
+                        <input type="checkbox" id="dishAvailable" checked>
+                        Блюдо доступно для заказа
+                    </label>
+
+                    <div class="form-actions">
+                        <button type="submit" class="primary-button">Сохранить</button>
+                        <button type="button" class="secondary-button" id="cancelDishForm">Отмена</button>
+                    </div>
+                </form>
+
+                <div id="dishesList" class="admin-list"></div>
+            </section>
+
+            <section class="admin-section" id="categories">
+                <div class="section-heading">
+                    <div>
+                        <span class="header-label">MENU STRUCTURE</span>
+                        <h2>Категории</h2>
+                    </div>
+                </div>
+
+                <form id="categoryForm" class="inline-form">
+                    <input type="text" id="categoryName" placeholder="Название категории" required>
+                    <button type="submit" class="primary-button">Добавить</button>
+                </form>
+
+                <div id="categoriesList" class="admin-list"></div>
+            </section>
+
+            <section class="admin-section" id="orders">
+                <div class="section-heading">
+                    <div>
+                        <span class="header-label">CUSTOMER ORDERS</span>
+                        <h2>Заказы клиентов</h2>
+                    </div>
+                    <button class="secondary-button" id="refreshOrders">Обновить</button>
+                </div>
+
+                <div id="ordersList" class="admin-list"></div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>
